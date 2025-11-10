@@ -1,0 +1,146 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 40px;
+    background: var(--color-black2);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* navbar padrão */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.navbar img {
+    width: 40px;
+    height: 40px;
+}
+
+/* lista de links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    margin-right: 50px;
+    color: var(--color-white);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease-in;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: var(--color-blue);
+}
+
+/* ícones */
+.navbar-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-right: 30px;
+}
+
+.icons i {
+    margin-right: 40px;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--color-white);
+}
+
+.sino {
+    font-size: 24px;
+    color: var(--color-white);
+    background-color: var(--color-blue);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.canto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.canto img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.canto i {
+    color: var(--color-white);
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* botão menu (mobile) */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: var(--color-white);
+}
+
+/* tablets */
+@media (max-width: 1024px) {
+    .navbar-icons .icons {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+}
+
+/* celulares */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 90px;
+        right: 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        background: var(--color-black2);
+        border: 2px solid var(--color-white);
+        width: 230px;
+        padding: 20px;
+        gap: 10px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    /* quando o menu está aberto */
+    .nav-links.open {
+        display: flex;
+    }
+
+    /* esconder ícones do canto no mobile */
+    .navbar-icons {
+        display: none;
+    }
+
+    /* exibir botão */
+    .menu-toggle {
+        display: block;
+    }
+}

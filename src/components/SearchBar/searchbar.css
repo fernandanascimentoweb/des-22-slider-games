@@ -1,0 +1,30 @@
+.search-bar {
+  background-color: #1b2838;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.search-bar input {
+  background-color: #0e141b;
+  border: none;
+  color: #fff;
+  padding: 10px 15px;
+  width: 400px;
+  border-radius: 4px;
+}
+
+.search-bar span {
+  color: #66c0f4;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .search-bar input{
+    width: 250px;
+  } 
+  
+}

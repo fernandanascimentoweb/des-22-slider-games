@@ -1,0 +1,114 @@
+.slider-container {
+  margin-top: 70px;
+  width: 100%;
+  height: 850px;
+  position: relative;
+}
+
+.slide {
+  width: 100%;
+  height: 850px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.slide::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+}
+
+.slide-text {
+  margin-left: 80px;
+  color: #fff;
+  max-width: 600px;
+  transform: translate(90px,240px);
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(27, 40, 56, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+}
+
+.slide-text h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.slide-text p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.slide-text button {
+  background-color: var(--color-blue);
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.slide-text button:hover {
+  background-color: #0b91ff;
+}
+
+
+/* 🔹 Responsivo - até 768px */
+@media (max-width: 768px) {
+  .slider-container {
+    height: 500px;
+  }
+
+  .slide {
+    height: 500px;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .slide-text {
+    margin: 0;
+    transform: none;
+    width: 90%;
+    max-width: 300px;
+    height: 200px;
+    text-align: center;
+    padding: 20px;
+    background: rgba(27, 40, 56, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    margin-bottom: 60px; /* afasta do fundo */
+  }
+
+  .slide-text h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .slide-text p {
+    font-size: 12px;
+    margin-bottom: 15px;
+  }
+
+  .slide-text button {
+    padding: 10px 20px;
+    font-size: 10px;
+  }
+
+  .slide::before {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8));
+  }
+}
+
